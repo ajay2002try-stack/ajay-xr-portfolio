@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f7cbd4; /* Soft pink background like your video */
+  font-family: sans-serif;
+  color: #333;
+}
+
+.webgl {
+  position: fixed; /* Keeps the 3D ring locked in place while scrolling */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1; /* Sits behind text */
+  pointer-events: none;
+}
+
+main {
+  position: relative;
+  z-index: 2; /* Sits on top of the 3D scene */
+}
+
+.slide {
+  height: 100vh; /* Each text section takes up 100% screen height */
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+}
+
+.content {
+  max-width: 500px;
+}
+
+.content.left { margin-right: auto; }
+.content.right { margin-left: auto; }
+
+h1 {
+  font-size: 4rem;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}

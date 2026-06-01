@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: 'Poppins', sans-serif;
+  background-color: #020204;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, rgba(255, 255, 255, 0.04), transparent 25%), #020204;
+  color: #fff;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+}
+
+section {
+  position: relative;
+}
+
+@keyframes particlePulse {
+  0%, 100% {
+    opacity: 0.1;
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    opacity: 0.28;
+    transform: translateY(-6px) scale(1.1);
+  }
+}
+
+.animate-particle {
+  animation: particlePulse 8s ease-in-out infinite;
+}
