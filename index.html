@@ -1,16 +1,569 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no3d">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ajay Kumar | XR Developer</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ajay Kumar S | XR Engineer</title>
+  <meta name="description" content="Ajay Kumar S - XR Engineer at E16 AI XR Technology, Unity VR Developer, Software Developer, and 3D Artist." />
+  <meta name="theme-color" content="#020204" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ajay Kumar S | XR Engineer" />
+  <meta property="og:description" content="VR safety training, an AR laser tag game, a traffic game and an earphone-mic camera app." />
+  <meta property="og:url" content="https://ajay-xr-portfolio.vercel.app/" />
+  <meta property="og:image" content="https://ajay-xr-portfolio.vercel.app/assets/preview.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-  <div id="root"></div>
-  <script type="module" src="/src/main.jsx"></script>
+  <a class="skip" href="#work">Skip to my work</a>
+  <canvas id="world" aria-hidden="true"></canvas>
 
+  <div class="intro" aria-hidden="true">
+    <p>Ajay Kumar</p>
+    <span>XR Engineer</span>
+  </div>
+
+  <header class="topbar">
+    <a class="topbar-name" href="#hero">Ajay Kumar S</a>
+    <span class="topbar-place">Tamil Nadu, India <span id="clock">--:--</span></span>
+    <nav class="topnav" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="toggle3d" class="toggle" type="button" aria-pressed="false" title="Turn the 3D background on or off">3D off</button>
+  </header>
+
+  <main>
+    <section id="hero" class="chapter chapter-hero" data-stage="0" data-side="1">
+      <h1>Hi, I'm Ajay</h1>
+      <div class="hero-copy">
+        <p class="roles">XR Engineer<br />Unity VR Developer<br />Software Developer<br />3D Artist</p>
+        <p class="lead">Building immersive Virtual Reality experiences, interactive applications, and modern software solutions that combine creativity with technology.</p>
+        <div class="actions">
+          <a class="button" href="#projects">View projects</a>
+          <a class="button button-quiet" href="#contact">Contact me</a>
+          <a class="button button-quiet" href="assets/Ajay-Kumar-S-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+        </div>
+      </div>
+      <p class="cue only3d"><span>Inside now: <strong id="world-name">NOVA</strong></span><span>Scroll to step inside</span></p>
+    </section>
+
+    <section id="work" class="chapter" data-stage="1" data-side="-1">
+      <div class="col">
+        <article class="card">
+<p class="tagline"><span class="tag">Current job</span><span>VR safety training for L&amp;T</span></p>
+        <h3>XR Engineer</h3>
+<p class="meta"><a href="https://www.linkedin.com/company/99212976/" target="_blank" rel="noreferrer">E16 AI XR Technology Pvt Ltd</a> | Full-time | <span class="nowrap">Jun 2026 - Present</span></p>
+        <p>
+          I build VR training simulations for L&amp;T. Workers put on a Pico headset and practise power transmission line, galvanizing and plant safety work in VR, where a mistake hurts nobody.
+        </p>
+
+        <h4>Responsibilities</h4>
+        <ul>
+          <li>Build step-by-step scenes that show how an accident happens, then the safe way to do the job.</li>
+          <li>Animate characters, vehicles and equipment with Blender and motion capture.</li>
+          <li>Set up voice and picture panels for English, Hindi, Tamil, Telugu and Bengali.</li>
+          <li>Write Unity tools that build and update training scenes faster.</li>
+        </ul>
+
+        <h4>Projects: Transmission Line</h4>
+        <ul>
+          <li>LC Shutdown</li>
+          <li>Stub Setting</li>
+          <li>Standing Below the Suspended Load</li>
+          <li>Transportation of Materials and Workmen</li>
+          <li>Releasing Lefty Arrangements After Final Sag (Wire Rope Coiling)</li>
+        </ul>
+
+        <h4>Projects: Plant</h4>
+        <ul>
+          <li>Galvanizing: Loading, Pickling and Dipping</li>
+          <li>Hot Rolling</li>
+        </ul>
+
+        <h4>Projects: Safety</h4>
+        <ul>
+          <li>Fire Extinguisher</li>
+          <li>First Aid</li>
+        </ul>
+
+        <h4>Tools</h4>
+        <div class="chip-list">
+          <span>Unity</span>
+          <span>C#</span>
+          <span>Pico XR</span>
+          <span>Blender</span>
+        </div>
+      
+        </article>
+      </div>
+    </section>
+
+    <section id="nova" class="chapter" data-stage="2" data-side="1">
+      <div class="col">
+        <header class="title reveal" id="projects"><h2>Projects</h2><p class="sub">Selected immersive VR and 3D experiences</p></header>
+        <article class="card">
+<p class="tagline"><span class="tag">AR game</span><span>Android, in development</span></p>
+          <h3>NOVA: AR Laser Tag</h3>
+          <p>
+            NOVA turns your room into a laser tag arena. The phone's rear camera shows the real world, and the game adds drones, targets and a first-person weapon.
+          </p>
+          <video controls muted loop playsinline preload="none" poster="assets/nova-latest.jpg" width="1280" height="576" aria-label="Solo practice in the newest version of NOVA, no sound"><source src="assets/nova-latest.mp4" type="video/mp4" /></video><p class="caption">Newest version (0.14.0) in its practice room, recorded on a PC. On the phone, your own room is the background. No sound.</p>
+          <div class="shot-row">
+            <img src="assets/nova-rifle.webp" alt="First-person view with a rifle, target, life bar and touch controls" width="1280" height="576" loading="lazy" />
+            <img src="assets/nova-lobby.webp" alt="NOVA home screen with game modes, two chosen guns and a start button" width="1280" height="576" loading="lazy" />
+          </div>
+          <p class="caption">The rifle up close, and the home screen.</p>
+        
+          <ul>
+            <li>Solo practice in waves against AR drones and targets</li>
+            <li>Friend modes on one phone, where on-device AI finds the player who agreed to join</li>
+            <li>Five weapons with scopes, modelled in Blender</li>
+            <li>Runs at about 60 fps in solo tests on my phone</li>
+            <li>No internet permission</li>
+          </ul>
+          <div class="chip-list">
+            <span>Unity 6</span>
+            <span>C#</span>
+            <span>AR Foundation</span>
+            <span>On-device AI</span>
+            <span>Blender</span>
+          </div>
+        
+        </article>
+      </div>
+    </section>
+
+    <section id="chevi" class="chapter" data-stage="3" data-side="-1">
+      <div class="col">
+        <article class="card">
+<p class="tagline"><span class="tag">Android app</span><span>Early version</span></p>
+          <h3>Chevi: Earphone-Mic Camera</h3>
+          <p>
+            I wanted to record videos with my earphones as the microphone, but my phone kept using its own mic. So I built a camera app that checks the earphone mic first.
+          </p>
+          <video controls muted playsinline preload="none" poster="assets/chevi-poster.jpg" width="720" height="900" aria-label="Chevi product film, 30 seconds, no sound">
+            <source src="assets/chevi-film.mp4" type="video/mp4" />
+          </video>
+          <p class="caption">30-second product film, made in 3D. No sound.</p>
+        
+          <ul>
+            <li>Tests the chosen mic for 0.9 seconds before recording</li>
+            <li>Stops recording if the mic disconnects</li>
+            <li>Records video up to 4K at 30 fps</li>
+            <li>Keeps recordings in an encrypted vault on the phone</li>
+            <li>Tested on one phone with a Bluetooth headset so far</li>
+          </ul>
+          <div class="chip-list">
+            <span>Kotlin</span>
+            <span>Jetpack Compose</span>
+            <span>Camera2</span>
+            <span>Audio Processing</span>
+            <span>SQLCipher</span>
+          </div>
+        
+        </article>
+      </div>
+    </section>
+
+    <section id="scooty" class="chapter" data-stage="4" data-side="1">
+      <div class="col">
+        <article class="card">
+<p class="tagline"><span class="tag">PC game</span><span>In development</span></p>
+          <h3>Desi Scooty Rush</h3>
+          <p>
+            A funny Indian traffic game. Ride a scooty through cows, autos, buses and dogs while your passenger shouts at you from the back seat.
+          </p>
+          <video controls muted loop playsinline preload="none" poster="assets/scooty-latest.jpg" width="1280" height="720" aria-label="Riding through different cities in the newest version of Desi Scooty Rush, no sound">
+            <source src="assets/scooty-latest.mp4" type="video/mp4" />
+          </video>
+          <p class="caption">Newest version (0.7): Delhi, Chennai, Kochi, Jaipur and Bengaluru. No sound.</p>
+        
+          <ul>
+            <li>Eight regions, including Chennai, Kochi, Delhi, Mumbai, Dubai and London</li>
+            <li>Traffic that really collides, and buses that stop for people</li>
+            <li>Food delivery, bike taxi and morning rush jobs</li>
+            <li>English, Tamil and Malayalam</li>
+          </ul>
+          <div class="chip-list">
+            <span>Unity 6</span>
+            <span>C#</span>
+            <span>URP</span>
+            <span>Blender</span>
+          </div>
+        
+        </article>
+      </div>
+    </section>
+
+    <section id="pov" class="chapter" data-stage="5" data-side="-1">
+      <div class="col">
+        <article class="card">
+<p class="tagline"><span class="tag">VR experience</span><span>Lead Developer</span></p>
+          
+          <h3>POV - Point of View (Vision Impairment Simulation)</h3>
+          <p>
+            POV is a Virtual Reality application designed to help users understand how people with different visual impairments experience the world.
+          </p>
+<p class="mode only3d">The forest now shows: <strong id="pov-mode">Normal vision</strong></p><video controls muted loop playsinline preload="none" poster="assets/pov-forest.webp" width="960" height="446" aria-label="POV demo, 24 seconds, no sound"><source src="assets/pov-demo.mp4" type="video/mp4" /></video><p class="caption">Demo of the VR application, made in Unity. No sound.</p><div class="shot-row">
+            <img src="assets/pov-colour.webp" alt="VR forest scene with a panel explaining protanomaly" width="960" height="446" loading="lazy" />
+            <img src="assets/pov-forest.webp" alt="VR forest scene with colour blindness modes to choose from" width="960" height="446" loading="lazy" />
+          </div>
+          <p>
+            The project creates immersive simulations that replicate various eye conditions, allowing users to experience challenges faced by visually impaired individuals.
+          </p>
+
+          <h4>Key Features</h4>
+          <ul>
+            <li>Vision impairment simulation</li>
+            <li>Real-time visual effects</li>
+            <li>First-person VR interaction</li>
+            <li>Accessibility awareness</li>
+            <li>Educational VR environment</li>
+            <li>Interactive user experience</li>
+            <li>Realistic environmental design</li>
+          </ul>
+
+          <h4>Technologies Used</h4>
+          <div class="chip-list">
+            <span>Unity 3D</span>
+            <span>C#</span>
+            <span>Blender</span>
+            <span>Virtual Reality SDK</span>
+            <span>3D Modeling</span>
+            <span>Interactive Design</span>
+          </div>
+
+          <p class="impact"><strong>Impact:</strong> Promotes awareness, accessibility, and empathy by helping users understand visual disabilities through immersive technology.</p>
+        
+          <h4>Challenges Solved</h4>
+          <ul>
+            <li>Created realistic vision impairment simulations</li>
+            <li>Optimized performance for smooth VR interaction</li>
+            <li>Designed intuitive educational navigation</li>
+            <li>Balanced realism with accessibility</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <div class="ending" data-stage="6" data-side="0">
+      <section id="more" class="block reveal">
+        <h2>More projects</h2>
+        <div class="grid two">
+<article class="card"><p class="tagline"><span class="tag">Visualization</span><span>Developer</span></p>
+          <h3>Cybersecurity Firewall Visualization</h3>
+<img src="assets/firewall-1.webp" alt="Server racks in the firewall simulation" width="960" height="540" loading="lazy" />
+<div class="shot-row"><img src="assets/firewall-2.webp" alt="Open network cabinet with switches and cables" width="960" height="540" loading="lazy" /><img src="assets/firewall-3.webp" alt="The protected PC on a desk" width="960" height="540" loading="lazy" /></div>
+          <p>
+            An interactive Unity simulation demonstrating how firewalls protect computer systems from malicious network traffic.
+          </p>
+          <p>
+            Users can visually observe packets traveling through a network while understanding how malicious packets are detected and blocked.
+          </p>
+
+          <h4>Features</h4>
+          <ul>
+            <li>Interactive packet simulation</li>
+            <li>Malware packet detection</li>
+            <li>Firewall filtering system</li>
+            <li>Network traffic visualization</li>
+            <li>Educational cybersecurity concepts</li>
+            <li>Real-time interactions</li>
+          </ul>
+
+          <h4>Technologies</h4>
+          <div class="chip-list">
+            <span>Unity</span>
+            <span>Blender</span>
+            <span>C#</span>
+            <span>Animation</span>
+            <span>Simulation Development</span>
+          </div>
+
+          <p class="impact"><strong>Learning Outcome:</strong> Provides a practical understanding of cybersecurity concepts through visual learning.</p>
+        </article>
+<article class="card"><p class="tagline"><span class="tag">Educational VR</span><span>Unity Developer Intern</span></p>
+          <h3>VR STEM Learning Platform</h3>
+<video controls muted loop playsinline preload="none" poster="assets/stem-lessons.jpg" width="960" height="540" aria-label="Scenes from six VR science lessons, 24 seconds, no sound"><source src="assets/stem-lessons.mp4" type="video/mp4" /></video>
+<p class="caption">Gravity, soil, metals, coal, force, and changes around us. No sound.</p>
+          <p>
+            A Virtual Reality educational application designed to make science and technology concepts easier to understand through immersive experiences.
+          </p>
+
+          <h4>Features</h4>
+          <ul>
+            <li>Interactive learning modules</li>
+            <li>Educational simulations</li>
+            <li>3D environments</li>
+            <li>Scientific visualization</li>
+            <li>Real-time interactions</li>
+            <li>User engagement systems</li>
+          </ul>
+
+          <h4>Technologies</h4>
+          <div class="chip-list">
+            <span>Unity</span>
+            <span>Blender</span>
+            <span>VR Development</span>
+            <span>Animation</span>
+            <span>Educational Technology</span>
+          </div>
+
+          <p class="impact"><strong>Impact:</strong> Improves student engagement and learning retention through experiential learning.</p>
+        </article></div>
+      </section>
+
+      <section id="about" class="block reveal">
+        <h2>About me</h2>
+        <article class="card two-thirds">
+      <p>
+        Hello! I am Ajay Kumar S, an XR Engineer at E16 AI XR Technology Pvt Ltd, where I build VR safety training simulations for L&amp;T. I completed my Master of Computer Applications (MCA) at SASTRA Deemed University.
+      </p>
+      <p>
+        I am passionate about creating innovative digital experiences through Virtual Reality, software development, and interactive technologies. My journey in technology has allowed me to explore Unity development, web technologies, 3D modeling, animation, and application development.
+      </p>
+      <p>
+        I enjoy solving real-world problems through programming and creating immersive experiences that educate, engage, and inspire users. My interests lie at the intersection of software engineering and emerging technologies such as Virtual Reality, Artificial Intelligence, and Interactive Simulations.
+      </p>
+      <p>
+        Through academic projects, internships, and personal learning, I have developed strong analytical thinking, problem-solving abilities, and technical expertise that help me build impactful solutions.
+      </p>
+      <p>
+        My goal is to contribute to cutting-edge technological innovations while continuously learning and growing as a developer.
+      </p>
+    <p class="quote">Transforming ideas into immersive digital experiences through Virtual Reality, 3D design, and software development.</p></article>
+      </section>
+
+      <section id="experience" class="block reveal">
+        <h2>Experience</h2>
+        <div class="two-thirds">
+<article class="card">
+        <h3>XR Engineer</h3>
+        <p class="meta"><a href="https://www.linkedin.com/company/99212976/" target="_blank" rel="noreferrer">E16 AI XR Technology Pvt Ltd</a> | Full-time | <span class="nowrap">Jun 2026 - Present</span></p>
+        <p>
+          I build VR safety training simulations for L&amp;T on Pico headsets: scenes, animation, voice and picture panels in five languages, and Unity tools. <a href="#work">See the projects</a>
+        </p>
+      </article>
+<article class="card">
+        <h3>Unity Developer Intern</h3>
+        <p class="meta">SASTRA Technology Business Incubator (FIRST TBI) | 2025</p>
+        <p>
+          During my internship, I worked on innovative Virtual Reality and educational technology projects aimed at enhancing learning through immersive experiences.
+        </p>
+
+        <h4>Responsibilities</h4>
+        <ul>
+          <li>Developed VR educational applications using Unity.</li>
+          <li>Built immersive 3D learning environments.</li>
+          <li>Designed interactive STEM-based simulations.</li>
+          <li>Created optimized 3D assets and environments.</li>
+          <li>Implemented animations and cinematic sequences.</li>
+          <li>Developed user interactions using Unity scripting.</li>
+          <li>Improved performance for real-time VR experiences.</li>
+          <li>Collaborated with teams to create educational content.</li>
+        </ul>
+
+        <h4>Skills Gained</h4>
+        <div class="chip-list">
+          <span>Unity Development</span>
+          <span>Virtual Reality Design</span>
+          <span>Interactive Learning Systems</span>
+          <span>Animation Integration</span>
+          <span>User Experience Design</span>
+          <span>Project Development Lifecycle</span>
+        </div>
+      </article></div>
+      </section>
+
+      <section id="education" class="block reveal">
+        <h2>Education</h2>
+        <div class="grid">
+<article class="card">
+          <h3>Master of Computer Applications (MCA)</h3>
+          <p class="meta">SASTRA Deemed University, Thanjavur | <span class="nowrap">2024 - 2026</span></p>
+          <p>CGPA: 7.3</p>
+          <h4>Relevant Coursework</h4>
+          <div class="chip-list">
+            <span>Data Structures and Algorithms</span>
+            <span>Database Management Systems</span>
+            <span>Software Engineering</span>
+            <span>Computer Networks</span>
+            <span>Operating Systems</span>
+            <span>Artificial Intelligence</span>
+            <span>Web Technologies</span>
+            <span>Cloud Computing</span>
+          </div>
+        </article>
+<article class="card">
+          <h3>Bachelor of Science in Computer Science</h3>
+          <p class="meta">National College, Tiruchirappalli | <span class="nowrap">2021 - 2024</span></p>
+          <p>CGPA: 7.8</p>
+        </article></div>
+      </section>
+
+      <section id="skills" class="block reveal">
+        <h2>Technical skills</h2>
+        <div class="grid">
+<article class="card">
+          <h3>Programming Languages</h3>
+          <ul>
+            <li>C#</li>
+            <li>Java</li>
+            <li>C++</li>
+            <li>JavaScript</li>
+            <li>C</li>
+            <li>SQL</li>
+          </ul>
+        </article>
+<article class="card">
+          <h3>Web Development</h3>
+          <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>React.js</li>
+            <li>Node.js</li>
+            <li>Express.js</li>
+            <li>MongoDB</li>
+            <li>MERN Stack</li>
+          </ul>
+        </article>
+<article class="card">
+          <h3>Virtual Reality Development</h3>
+          <ul>
+            <li>Unity 3D</li>
+            <li>XR Development</li>
+            <li>Pico XR</li>
+            <li>AR Foundation</li>
+            <li>VR Interaction Design</li>
+            <li>Educational Simulations</li>
+            <li>Immersive Experiences</li>
+          </ul>
+        </article>
+<article class="card">
+          <h3>3D Design and Animation</h3>
+          <ul>
+            <li>Blender</li>
+            <li>3D Modeling</li>
+            <li>Texturing</li>
+            <li>Animation</li>
+            <li>Asset Optimization</li>
+            <li>Environment Design</li>
+          </ul>
+        </article>
+<article class="card">
+          <h3>Software Development</h3>
+          <ul>
+            <li>Object-Oriented Programming</li>
+            <li>Data Structures</li>
+            <li>Algorithms</li>
+            <li>Database Design</li>
+            <li>Software Engineering</li>
+            <li>Problem Solving</li>
+          </ul>
+        </article>
+<article class="card"><h3>Specializations</h3><ul><li>XR Engineering</li><li>Virtual Reality Development</li><li>Unity Game Development</li><li>3D Modeling &amp; Animation</li><li>Web Development</li><li>Software Engineering</li><li>Interactive Learning Applications</li></ul></article></div>
+      </section>
+
+      <section id="certifications" class="block reveal">
+        <h2>Certifications</h2>
+        <div class="grid certs">
+<article class="card">
+        <p class="tagline"><span class="tag">Anthropic</span><span>Issued Dec 2026</span></p>
+        <h3>Claude Academy: AI Fluency: Framework and foundations</h3>
+        <p class="credential">Credential ID 3d1e5725eeb8cbc97b514e49c8ee4c3b</p>
+        <div class="actions"><a class="button button-quiet" href="https://academy.claude.com/verify/3d1e5725eeb8cbc97b514e49c8ee4c3b" target="_blank" rel="noreferrer">Show credential</a></div>
+      </article>
+<article class="card">
+        <p class="tagline"><span class="tag">Anthropic</span><span>Issued Dec 2026</span></p>
+        <h3>Claude Academy: Claude 101</h3>
+        <p class="credential">Credential ID f37ca8ff0cf28f7a2f73f18ce6c80a75</p>
+        <div class="actions"><a class="button button-quiet" href="https://academy.claude.com/verify/f37ca8ff0cf28f7a2f73f18ce6c80a75" target="_blank" rel="noreferrer">Show credential</a></div>
+      </article>
+<article class="card">
+        <h3>NPTEL: Introduction to Industry 4.0 and Industrial Internet of Things</h3>
+        <p>Learned concepts related to smart manufacturing, IoT integration, and industrial automation.</p>
+      </article>
+<article class="card">
+        <h3>NPTEL: Cloud Computing</h3>
+        <p>Studied cloud architecture, virtualization, deployment models, and distributed systems.</p>
+      </article>
+<article class="card">
+        <h3>NPTEL: Privacy and Security in Online Social Media</h3>
+        <p>Gained understanding of cybersecurity, privacy protection, digital identity, and social media security.</p>
+      </article></div>
+      </section>
+
+      <section id="goals" class="block reveal">
+        <h2>Achievements and goals</h2>
+        <div class="grid"><article class="card"><h3>Achievements</h3>
+      <ul>
+        <li>Build VR safety training simulations for L&amp;T at E16 AI XR Technology.</li>
+        <li>Built NOVA, an AR laser tag game with on-device AI.</li>
+        <li>Built Chevi, an Android camera app that records with an earphone mic.</li>
+        <li>Building Desi Scooty Rush, an Indian traffic game in Unity.</li>
+        <li>Developed multiple Virtual Reality applications using Unity.</li>
+        <li>Created educational technology solutions for STEM learning.</li>
+        <li>Built immersive simulations for awareness and training.</li>
+        <li>Worked on cybersecurity visualization systems.</li>
+        <li>Built a strong foundation in software development and computer science.</li>
+        <li>Continuously learning emerging technologies and modern development practices.</li>
+      </ul>
+    </article><article class="card"><h3>Future Goals</h3>
+      <p>
+        I aspire to keep growing as an XR Engineer, Software Engineer and VR Developer, contributing to innovative technologies that solve real-world problems.
+      </p>
+      <h3>My Interests</h3>
+      <div class="chip-list">
+        <span>Virtual Reality</span>
+        <span>Artificial Intelligence</span>
+        <span>Software Engineering</span>
+        <span>Interactive Learning Systems</span>
+        <span>3D Development</span>
+        <span>Cloud Technologies</span>
+        <span>Human-Computer Interaction</span>
+      </div>
+    </article></div>
+      </section>
+
+      <section id="contact" class="block reveal">
+        <h2>Contact</h2>
+        <article class="card two-thirds">
+          <h3 class="big">Let's build immersive digital experiences together.</h3>
+          <p>Reach out for VR development, Unity projects, 3D simulations, and interactive application design.</p>
+          <ul class="contact-list">
+        <li><strong>Email:</strong> <a href="mailto:ajay2002try@gmail.com">ajay2002try@gmail.com</a></li>
+        <li><strong>Phone:</strong> <a href="tel:+919360700348">+91 9360700348</a></li>
+        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/ajay-kumar14" target="_blank" rel="noreferrer">www.linkedin.com/in/ajay-kumar14</a></li>
+        <li><strong>Work:</strong> XR Engineer at E16 AI XR Technology Pvt Ltd</li>
+        <li><strong>Education:</strong> MCA at SASTRA Deemed University</li>
+        <li><strong>Languages:</strong> Tamil and English</li>
+        <li><strong>Location:</strong> Tamil Nadu, India</li>
+      </ul>
+          <div class="actions"><a class="button" href="mailto:ajay2002try@gmail.com">Email Ajay</a></div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>Designed and developed by Ajay Kumar S. The 3D scooty, drones and targets are from my own games.</p>
+    <p>Headset: "<a href="https://sketchfab.com/3d-models/apple-vision-pro-1deb589878a84635bcf1e3c3d6502899" target="_blank" rel="noreferrer">Apple Vision Pro</a>" by <a href="https://sketchfab.com/Bernardofer" target="_blank" rel="noreferrer">Bernardo Ferreira Baptista</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noreferrer">CC BY-NC 4.0</a>, simplified for the web.</p>
+    <p><a href="#hero">Back to top</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="assets/world.js" defer></script>
 </body>
 </html>
